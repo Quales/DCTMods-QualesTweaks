@@ -1,0 +1,14 @@
+{
+  "tweaks": [
+    { "target": "settings:DCTBotSettings", "set": { "HubMaxTargets": 512 } },
+    { "target": "settings:DCTBotSettings", "set": { "MaxTargets": 128 } },
+    { "target": "settings:DCTBotSettings", "set": { "HubRangeUpgraded": 25600 } },
+    { "target": "asset:/Game/DCT/Data/DA_Build_Ups.DA_Build_Ups", "set": { "DisplayName": "UPS 40 kW" } },
+    { "target": "asset:/Game/DCT/Data/DA_Build_UpsLarge.DA_Build_UpsLarge", "set": { "DisplayName": "UPS 400 kW" } },
+    { "target": "settings:DCTMiningSettings", "set": { "Coins[1].DisplayName": "Bitcoin", "Coins[1].Ticker": "BTC" } },
+    { "target": "settings:DCTMiningSettings", "set": { "Coins[2].DisplayName": "DogeCoin", "Coins[2].Ticker": "DOGE" } },
+    { "target": "settings:DCTMiningSettings", "set": { "Coins[3].DisplayName": "Ethereum", "Coins[3].Ticker": "ETH" } },
+    { "target": "settings:DCTWorkbenchSettings", "mul": { "FitSeconds": 0.25, "FlashSeconds": 0.25, "BurnInSeconds": 0.25, "RepairBurnInSeconds": 0.25 } },
+    { "target": "settings:DCTBladeSettings", "set": { "MaxKeepSpares": 32 } }
+  ]
+}
