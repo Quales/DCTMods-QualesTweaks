@@ -1,0 +1,22 @@
+{
+  "parts": [
+    {
+      "id": "drive_nvme122",
+      "base": "drive_nvme",
+      "name": "NVMe 122 TB",
+      "short_name": "NVMe 122 TB",
+      "description": "Storage: 122 TB, 37 W.",
+      "price": 87500,
+      "set": { "StorageTokens": 305000, "PowerWatts": 37, "Tier": 3 }
+    },
+    {
+      "id": "drive_nvme256",
+      "base": "drive_nvme",
+      "name": "NVMe 256 TB",
+      "short_name": "NVMe 256 TB",
+      "description": "Storage: 256 TB, 77 W.",
+      "price": 125000,
+      "set": { "StorageTokens": 640000, "PowerWatts": 77, "Tier": 4 }
+    }
+  ]
+}
