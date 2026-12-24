@@ -1,0 +1,21 @@
+{
+  "parts": [
+    {
+      "id": "ram_512",
+      "base": "ram_256",
+      "name": "512 GB DDR5 ECC",
+      "description": "RAM: 512 GB, 18 W.",
+      "price": 4500,
+      "set": { "RamGB": 512, "PowerWatts": 18, "Tier": 6 }
+    },
+    {
+      "id": "gpu_rubin",
+      "base": "gpu_b300",
+      "name": "RX101",
+      "short_name": "RX101",
+      "description": "GPU for tier 6 racks: 400 tokens/s \u00b7 2600 W \u00b7 needs 512 GB RAM.",
+      "price": 150000,
+      "set": { "PowerWatts": 2600, "RamNeedGB": 512, "HashRate": 960, "TokensPerSecond": 400, "Tier": 6 }
+    }
+  ]
+}

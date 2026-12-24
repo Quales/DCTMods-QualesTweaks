@@ -1,9 +1,9 @@
 {
   "id": "QualesTweaks",
   "name": "Quales' Personal Tweaks",
-  "version": "2.3.0",
+  "version": "2.5.1",
   "author": "Quales",
-  "description": "Quales' personal balance tweaks: Bot Hub max machines 64 -> 512, regular bot max targets 16 -> 128, Bot Hub upgraded range 60m -> 256m, UPS 8kW -> 40kW, UPS 30kW -> 400kW, Mini Reactor 400kW -> 1600kW, Coolant Distribution Unit 35kW/17.5 L/min -> 175kW/87.5 L/min, coins renamed: ByteCoin -> Bitcoin, HypeCoin -> DogeCoin, GreenHash -> Ethereum, workbench fit/flash/burn-in time x0.25 (faster blade building and repair), technician max blade spares 8 -> 32, new NVMe 122 TB ($350k) and 256 TB ($500k) storage parts.",
+  "description": "Quales' personal balance tweaks: Bot Hub max machines 64 -> 512, regular bot max targets 16 -> 128, Bot Hub upgraded range 60m -> 256m, UPS 8kW -> 40kW, UPS 30kW -> 400kW, Mini Reactor 400kW -> 1600kW, Coolant Distribution Unit 35kW/17.5 L/min -> 175kW/87.5 L/min, coins renamed: ByteCoin -> Bitcoin, HypeCoin -> DogeCoin, GreenHash -> Ethereum, workbench fit/flash/burn-in time x0.25 (faster blade building and repair), technician max blade spares 8 -> 32, new NVMe 122 TB ($350k) and 256 TB ($500k) storage parts, new RX101 GPU (Rubin-tier, tier 6) and 512 GB RAM stick.",
   "min_modkit": "0.3.0",
   "multiplayer": "host_only"
 }
