@@ -13,9 +13,9 @@
       "base": "gpu_b300",
       "name": "RX101",
       "short_name": "RX101",
-      "description": "GPU for tier 6 racks: 400 tokens/s \u00b7 2600 W \u00b7 needs 512 GB RAM.",
+      "description": "GPU for tier 6 racks: 400 tokens/s \u00b7 1300 W \u00b7 needs 512 GB RAM. Four of them need the 6000 W PSU.",
       "price": 150000,
-      "set": { "PowerWatts": 2600, "RamNeedGB": 512, "HashRate": 960, "TokensPerSecond": 400, "Tier": 6 }
+      "set": { "PowerWatts": 1300, "RamNeedGB": 512, "HashRate": 960, "TokensPerSecond": 400, "Tier": 6 }
     }
   ]
 }
