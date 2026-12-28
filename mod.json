@@ -1,10 +1,10 @@
 {
   "id": "QualesTweaks",
   "name": "Quales' Personal Tweaks",
-  "version": "2.5.2",
+  "version": "2.9.1",
   "author": "Quales",
   "game_version": "1.0.3",
-  "description": "Quales' personal balance tweaks: Bot Hub max machines 64 -> 512, regular bot max targets 16 -> 128, Bot Hub upgraded range 60m -> 256m, UPS 8kW -> 40kW, UPS 30kW -> 400kW, Mini Reactor 400kW -> 1600kW, Coolant Distribution Unit 35kW/17.5 L/min -> 175kW/87.5 L/min, coins renamed: ByteCoin -> Bitcoin, HypeCoin -> DogeCoin, GreenHash -> Ethereum, workbench fit/flash/burn-in time x0.25 (faster blade building and repair), technician max blade spares 8 -> 32, new NVMe 122 TB ($350k) and 256 TB ($500k) storage parts, new RX101 GPU (Rubin-tier, tier 6, 1300 W to fit 8 per mainframe) and 512 GB RAM stick.",
+  "description": "Quales' personal balance tweaks: Bot Hub max machines 64 -> 512, regular bot max targets 16 -> 128, Bot Hub upgraded range 60m -> 1024m, regular bot station max range 25m -> 512m, UPS 8kW -> 40kW, UPS 30kW -> 400kW, Mini Reactor 400kW -> 1600kW, Coolant Distribution Unit 35kW/17.5 L/min -> 175kW/87.5 L/min, max hall stage water mains flow 600 -> 2000 L/min, max active projects 16 -> 64, max live products 16 -> 128, coins renamed: ByteCoin -> Bitcoin, HypeCoin -> DogeCoin, GreenHash -> Ethereum, workbench fit/flash/burn-in time x0.25 (faster blade building and repair), technician max blade spares 8 -> 32, new NVMe 122 TB ($350k) and 256 TB ($500k) storage parts, new RX101 GPU (Rubin-tier, tier 6, 1300 W to fit 8 per mainframe) and 512 GB RAM stick.",
   "min_modkit": "0.3.0",
   "multiplayer": "host_only"
 }

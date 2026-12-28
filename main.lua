@@ -15,8 +15,6 @@ local function apply_all()
     end)
   end
 
-  -- Substation is deliberately left alone: PowerStripPlus already manages
-  -- its CapacityKW, and fighting it here would just make it flicker.
   for _, o in ipairs(DCT.find_all("DCTMiniReactor")) do
     pcall(function() o.CapacityKW = 1600 end)
   end
@@ -26,6 +24,37 @@ local function apply_all()
   -- separate field), so one set covers both x5.
   for _, o in ipairs(DCT.find_all("DCTCoolantDistributionUnit")) do
     pcall(function() o.CapacityKW = 175 end)
+  end
+
+  -- Max hall stage's water mains flow: 600 -> 2000 L/min. This lives on the
+  -- UDCTProgressionCatalog data asset (not a settings class a plain tweak
+  -- can target), but DCTWaterMain.Budget.BudgetLPerMin reads it live, so
+  -- editing it here takes effect immediately, no restart needed.
+  for _, o in ipairs(DCT.find_all("DCTProgressionCatalog")) do
+    pcall(function()
+      local stages = o.HallStages
+      if stages[4] then stages[4].MainsFlowLPerMin = 2000 end
+    end)
+  end
+
+  -- Max active projects: 16 -> 64. Plain reflected int32 on the project
+  -- manager component itself (not a settings class), writable directly.
+  for _, o in ipairs(DCT.find_all("DCTProjectManagerComponent")) do
+    pcall(function() o.MaxActiveProjects = 64 end)
+  end
+
+  -- Max live products: 16 -> 128. Real formula (confirmed live) is
+  -- min(ProductSlotsBase + ProductSlotsPerLevel * (Level - 1), MaxProductSlots),
+  -- found on the UDCTProjectCatalog data asset referenced by each project
+  -- manager's .Catalog. Setting Base = Max = 128 gives a flat 128 at every
+  -- level (the add term is always >= 0, so the min always lands on 128),
+  -- instead of only mattering once per-level growth would exceed it.
+  for _, o in ipairs(DCT.find_all("DCTProjectManagerComponent")) do
+    pcall(function()
+      local cat = o.Catalog
+      cat.ProductSlotsBase = 128
+      cat.MaxProductSlots = 128
+    end)
   end
 end
 

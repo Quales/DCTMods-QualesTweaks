@@ -2,7 +2,8 @@
   "tweaks": [
     { "target": "settings:DCTBotSettings", "set": { "HubMaxTargets": 512 } },
     { "target": "settings:DCTBotSettings", "set": { "MaxTargets": 128 } },
-    { "target": "settings:DCTBotSettings", "set": { "HubRangeUpgraded": 25600 } },
+    { "target": "settings:DCTBotSettings", "set": { "HubRangeUpgraded": 102400 } },
+    { "target": "settings:DCTBotSettings", "set": { "MaxRange": 51200 } },
     { "target": "asset:/Game/DCT/Data/DA_Build_Ups.DA_Build_Ups", "set": { "DisplayName": "UPS 40 kW" } },
     { "target": "asset:/Game/DCT/Data/DA_Build_UpsLarge.DA_Build_UpsLarge", "set": { "DisplayName": "UPS 400 kW" } },
     { "target": "settings:DCTMiningSettings", "set": { "Coins[1].DisplayName": "Bitcoin", "Coins[1].Ticker": "BTC" } },
