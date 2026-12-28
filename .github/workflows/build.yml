@@ -1,0 +1,39 @@
+name: Build and Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package mod zip
+        shell: pwsh
+        run: |
+          $stage = "stage/QualesTweaks"
+          New-Item -ItemType Directory -Force $stage | Out-Null
+          Copy-Item main.lua, mod.json, LICENSE "$stage/"
+          Copy-Item tweaks, parts "$stage/" -Recurse
+          Compress-Archive -Path "stage/QualesTweaks" -DestinationPath "QualesTweaks.zip"
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: QualesTweaks
+          path: QualesTweaks.zip
+
+      - name: Create release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: QualesTweaks.zip
+          generate_release_notes: true
