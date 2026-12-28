@@ -43,17 +43,17 @@ local function apply_all()
     pcall(function() o.MaxActiveProjects = 64 end)
   end
 
-  -- Max live products: 16 -> 128. Real formula (confirmed live) is
+  -- Max live products: 16 -> 256. Real formula (confirmed live) is
   -- min(ProductSlotsBase + ProductSlotsPerLevel * (Level - 1), MaxProductSlots),
   -- found on the UDCTProjectCatalog data asset referenced by each project
-  -- manager's .Catalog. Setting Base = Max = 128 gives a flat 128 at every
-  -- level (the add term is always >= 0, so the min always lands on 128),
+  -- manager's .Catalog. Setting Base = Max = 256 gives a flat 256 at every
+  -- level (the add term is always >= 0, so the min always lands on 256),
   -- instead of only mattering once per-level growth would exceed it.
   for _, o in ipairs(DCT.find_all("DCTProjectManagerComponent")) do
     pcall(function()
       local cat = o.Catalog
-      cat.ProductSlotsBase = 128
-      cat.MaxProductSlots = 128
+      cat.ProductSlotsBase = 256
+      cat.MaxProductSlots = 256
     end)
   end
 end

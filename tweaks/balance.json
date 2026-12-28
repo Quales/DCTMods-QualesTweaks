@@ -1,6 +1,6 @@
 {
   "tweaks": [
-    { "target": "settings:DCTBotSettings", "set": { "HubMaxTargets": 512 } },
+    { "target": "settings:DCTBotSettings", "set": { "HubMaxTargets": 1024 } },
     { "target": "settings:DCTBotSettings", "set": { "MaxTargets": 128 } },
     { "target": "settings:DCTBotSettings", "set": { "HubRangeUpgraded": 102400 } },
     { "target": "settings:DCTBotSettings", "set": { "MaxRange": 51200 } },
